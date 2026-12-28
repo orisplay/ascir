@@ -1,5 +1,13 @@
 # ASCIR - Agentic Supply-Chain Incident Routing
 
+## [Launch the interactive ASCIR workbench →](https://orisplay.github.io/ascir/)
+
+Simulate a peer outage, replay three committed Fabric transactions, or inspect
+block 787 to see what an excluded organization can infer. The demo uses
+synthetic scenarios and archived results. It sends no live reports.
+
+[Browse the reference API fixtures](https://orisplay.github.io/ascir/api/index.json)
+
 A forensic framework for detecting agentic-AI supply-chain compromises at the
 artifact level and disseminating compromise notifications across jurisdictions
 through a permissioned blockchain.

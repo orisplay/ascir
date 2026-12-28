@@ -1,5 +1,7 @@
 # ASCIR - Agentic Supply-Chain Incident Routing
 
+[![DOI for ASCIR 1.0.0](https://zenodo.org/badge/DOI/10.5281/zenodo.25725001.svg)](https://doi.org/10.5281/zenodo.25725001)
+
 ## [Launch the interactive ASCIR workbench →](https://orisplay.github.io/ascir/)
 
 Simulate a peer outage, replay three committed Fabric transactions, or inspect
@@ -62,7 +64,9 @@ documentation are released under CC-BY-4.0.
 
 ## Citation
 
-Aigbogun, O. O. (2026). ASCIR: Agentic Supply-Chain Incident Routing [Computer software]. GitHub. https://github.com/orisplay/ascir
+[Version 1.0.0](https://doi.org/10.5281/zenodo.25725001) · [All versions](https://doi.org/10.5281/zenodo.25725000)
+
+Aigbogun, O. O. (2026). ASCIR: Agentic Supply-Chain Incident Routing (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25725001
 
 For reproducibility, include the release tag or commit you used. [Citation metadata](CITATION.cff)
 
@@ -71,9 +75,11 @@ For reproducibility, include the release tag or commit you used. [Citation metad
   author = {Aigbogun, Osayomore O.},
   title = {{ASCIR}: Agentic Supply-Chain Incident Routing},
   year = {2026},
-  howpublished = {GitHub},
+  publisher = {Zenodo},
+  version = {1.0.0},
+  doi = {10.5281/zenodo.25725001},
   note = {Computer software},
-  url = {https://github.com/orisplay/ascir}
+  url = {https://doi.org/10.5281/zenodo.25725001}
 }
 ```
 

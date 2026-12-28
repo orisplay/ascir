@@ -14,3 +14,5 @@ abstract: >-
   ASCIR supports artifact-level detection and jurisdiction-aware incident routing
   using Hyperledger Fabric. The included browser workbench combines synthetic
   routing simulations with archived registry, transaction and observer results.
+doi: "10.5281/zenodo.25725001"
+date-released: 2026-12-28

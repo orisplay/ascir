@@ -1,0 +1,33 @@
+{
+  "scenario": "ci_single",
+  "channel": [
+    "Org1MSP",
+    "Org2MSP",
+    "Org3MSP",
+    "Org4MSP"
+  ],
+  "report": {
+    "component_name": "scada-telemetry-agent",
+    "reporter_org": "Org1MSP",
+    "policy_metadata": {
+      "affected_sectors": [
+        "CI"
+      ],
+      "affected_jurisdictions": [],
+      "distribution_scope": "single_jurisdiction",
+      "severity": "high"
+    }
+  },
+  "authorized_recipients": [
+    "Org2MSP"
+  ],
+  "policy_trace": [
+    {
+      "rule": "sector_mapping",
+      "input": "CI",
+      "added": [
+        "Org2MSP"
+      ]
+    }
+  ]
+}

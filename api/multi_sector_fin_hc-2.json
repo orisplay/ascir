@@ -1,0 +1,37 @@
+{
+  "scenario": "multi_sector_fin_hc",
+  "channel": [
+    "Org1MSP",
+    "Org2MSP"
+  ],
+  "report": {
+    "component_name": "cross-domain-agent",
+    "reporter_org": "Org2MSP",
+    "policy_metadata": {
+      "affected_sectors": [
+        "FIN",
+        "HC"
+      ],
+      "affected_jurisdictions": [],
+      "distribution_scope": "multi_jurisdiction",
+      "severity": "high"
+    }
+  },
+  "authorized_recipients": [
+    "Org1MSP"
+  ],
+  "policy_trace": [
+    {
+      "rule": "sector_mapping",
+      "input": "FIN",
+      "added": [
+        "Org1MSP"
+      ]
+    },
+    {
+      "rule": "sector_mapping",
+      "input": "HC",
+      "added": []
+    }
+  ]
+}

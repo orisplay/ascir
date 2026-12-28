@@ -1,0 +1,29 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>ASCIR · Routing lab</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#112f49;font:16px/1.5 system-ui}main,nav{width:min(1120px,92%);margin:auto}header{background:#102c46;color:white}nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav{padding:19px 0}nav b{letter-spacing:3px}a{color:#10655e}nav a,.dark a{color:#a1efdf}h1{font-size:clamp(30px,5vw,48px);letter-spacing:-1.7px;margin:4px 0}p{margin:4px 0 20px;color:#526980}small,label{font:bold 12px monospace;text-transform:uppercase;letter-spacing:1px}main{padding:34px 0}.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}section{background:white;border:1px solid #dae2ed;border-radius:16px;padding:23px;min-width:0}.controls{margin:22px 0;display:flex;gap:20px;flex-wrap:wrap}label{flex:1;min-width:205px}select,button{border:1px solid #cad6e2;border-radius:8px;padding:12px;font:600 15px system-ui;background:#f7faff;color:inherit;cursor:pointer}select{display:block;width:100%;margin-top:9px}button{background:#77e1c6;color:#092d37;border:0}h2{margin:0 0 12px;font-size:21px}.peer{padding:13px;margin:8px 0;border-radius:9px;background:#eff3f8;font-size:14px}.yes{background:#d8f7ed;color:#005448}.self{background:#dfebff;color:#204993}.dark{background:#102c46;color:white}.dark p,pre{color:#bce6ee;font:14px/1.55 monospace;overflow-wrap:anywhere;white-space:pre-wrap}pre{height:352px;overflow:auto;background:#091f33;border-radius:8px;padding:16px}li{margin:8px 0;font-size:14px}footer{padding:24px 0;font-size:14px}#meta{overflow-wrap:anywhere}@media(max-width:780px){.grid{grid-template-columns:1fr}section{padding:16px}}
+</style>
+<header><nav><b>◈ ASCIR</b><a href="https://github.com/orisplay/ascir">Source on GitHub ↗</a></nav></header>
+<main><small>Agentic supply-chain incident routing · Policy simulator</small>
+<h1>Who receives the alert?</h1><p>Explore 11 synthetic incidents across three channel sizes. Each result comes from the Python reference model. No reports are sent.</p>
+<section class=controls><label>Incident scenario<select id=sc></select></label><label>Channel size<select id=num><option value=4>4 organizations</option><option value=3>3 organizations</option><option value=2>2 organizations</option></select></label></section>
+<div class=grid><section><h2 id=count></h2><p id=meta></p><div id=peers></div><h3>Policy trace</h3><ol id=trace></ol></section>
+<section class=dark><div class=row><h2>API explorer</h2><button id=run>Run GET →</button></div><p id=path></p><small id=status role=status></small><pre id=result></pre><div class=row><a id=raw target=_blank>Open JSON ↗</a><a href="api/index.json">All 33 results</a></div></section></div>
+<footer>Read-only reference data · No live Fabric connection · <a href="https://github.com/orisplay/ascir/tree/main/backend">Original backend</a> · <a href="https://github.com/orisplay">GitHub profile</a></footer></main>
+<script src="offline.js"></script><script>
+const el=id=>document.getElementById(id),sc=el('sc'),num=el('num'),names=['Finance','Infrastructure','Healthcare','National response'];
+const friendly=s=>s.replaceAll('_',' ').replace(/\b(ci|gov|hc|fin)\b/g,m=>m.toUpperCase());
+for(const r of Object.values(fixtures))if(r.channel.length===4)sc.add(new Option(friendly(r.scenario),r.scenario));
+sc.value='ci_critical_reporter_ci';
+let seq=0;
+async function render(){
+ const ticket=++seq,key=sc.value+'-'+num.value,url='api/'+key+'.json',r=fixtures[key],p=r.report.policy_metadata,d=r.authorized_recipients;
+ el('count').textContent=d.length+' selected recipient'+(d.length===1?'':'s');
+ el('meta').textContent=r.report.component_name+' · '+p.severity+' · '+p.affected_sectors.join(', ');
+ el('peers').replaceChildren();r.channel.forEach((o,i)=>{let div=document.createElement('div'),self=o===r.report.reporter_org,yes=d.includes(o);div.className='row peer '+(yes?'yes':self?'self':'');div.textContent=(i+1)+' · '+names[i];let b=document.createElement('b');b.textContent=yes?'Recipient':self?'Reporter':'Outside route';div.append(b);el('peers').append(div)});
+ el('trace').replaceChildren();for(const t of r.policy_trace){let li=document.createElement('li');li.textContent=friendly(t.rule)+' · '+t.input+' → '+(t.removed?'remove '+t.removed:t.added?.length?'add '+t.added:'no addition');el('trace').append(li)}
+ el('raw').href=url;el('path').textContent='GET  '+new URL(url,location.href).href;el('status').textContent='Loading';el('result').textContent='';
+ try{let data=r,msg='Offline preview · embedded JSON';if(location.protocol!=='file:'){const res=await fetch(url,{cache:'no-store'});if(!res.ok)throw Error(res.status);data=await res.json();if(JSON.stringify(data)!==JSON.stringify(r))throw Error('Unexpected response');msg='200 OK · application/json'}
+ if(ticket===seq){el('status').textContent=msg;el('result').textContent=JSON.stringify(data,null,2)}}catch(e){if(ticket===seq)el('status').textContent='GET failed · '+e.message}
+}
+sc.onchange=num.onchange=el('run').onclick=render;render()
+</script></html>

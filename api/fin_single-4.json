@@ -1,0 +1,33 @@
+{
+  "scenario": "fin_single",
+  "channel": [
+    "Org1MSP",
+    "Org2MSP",
+    "Org3MSP",
+    "Org4MSP"
+  ],
+  "report": {
+    "component_name": "ledger-recon-agent",
+    "reporter_org": "Org2MSP",
+    "policy_metadata": {
+      "affected_sectors": [
+        "FIN"
+      ],
+      "affected_jurisdictions": [],
+      "distribution_scope": "single_jurisdiction",
+      "severity": "high"
+    }
+  },
+  "authorized_recipients": [
+    "Org1MSP"
+  ],
+  "policy_trace": [
+    {
+      "rule": "sector_mapping",
+      "input": "FIN",
+      "added": [
+        "Org1MSP"
+      ]
+    }
+  ]
+}

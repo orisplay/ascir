@@ -1,0 +1,38 @@
+{
+  "scenario": "hc_plus_explicit_fin_org",
+  "channel": [
+    "Org1MSP",
+    "Org2MSP"
+  ],
+  "report": {
+    "component_name": "health-billing-agent",
+    "reporter_org": "Org2MSP",
+    "policy_metadata": {
+      "affected_sectors": [
+        "HC"
+      ],
+      "affected_jurisdictions": [
+        "Org1MSP"
+      ],
+      "distribution_scope": "multi_jurisdiction",
+      "severity": "high"
+    }
+  },
+  "authorized_recipients": [
+    "Org1MSP"
+  ],
+  "policy_trace": [
+    {
+      "rule": "sector_mapping",
+      "input": "HC",
+      "added": []
+    },
+    {
+      "rule": "explicit_jurisdiction",
+      "input": "Org1MSP",
+      "added": [
+        "Org1MSP"
+      ]
+    }
+  ]
+}

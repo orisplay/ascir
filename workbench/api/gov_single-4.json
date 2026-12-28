@@ -1,0 +1,33 @@
+{
+  "scenario": "gov_single",
+  "channel": [
+    "Org1MSP",
+    "Org2MSP",
+    "Org3MSP",
+    "Org4MSP"
+  ],
+  "report": {
+    "component_name": "records-clerk-agent",
+    "reporter_org": "Org1MSP",
+    "policy_metadata": {
+      "affected_sectors": [
+        "GOV"
+      ],
+      "affected_jurisdictions": [],
+      "distribution_scope": "single_jurisdiction",
+      "severity": "medium"
+    }
+  },
+  "authorized_recipients": [
+    "Org4MSP"
+  ],
+  "policy_trace": [
+    {
+      "rule": "sector_mapping",
+      "input": "GOV",
+      "added": [
+        "Org4MSP"
+      ]
+    }
+  ]
+}

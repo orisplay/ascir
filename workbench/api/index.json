@@ -1,0 +1,1258 @@
+{
+  "fin_single-2": {
+    "scenario": "fin_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "ledger-recon-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "FIN"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org1MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "FIN",
+        "added": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "fin_single-3": {
+    "scenario": "fin_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "ledger-recon-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "FIN"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org1MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "FIN",
+        "added": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "fin_single-4": {
+    "scenario": "fin_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "ledger-recon-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "FIN"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org1MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "FIN",
+        "added": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "ci_single-2": {
+    "scenario": "ci_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "scada-telemetry-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org2MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      }
+    ]
+  },
+  "ci_single-3": {
+    "scenario": "ci_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "scada-telemetry-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org2MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      }
+    ]
+  },
+  "ci_single-4": {
+    "scenario": "ci_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "scada-telemetry-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org2MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      }
+    ]
+  },
+  "hc_single-2": {
+    "scenario": "hc_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "clinical-data-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "HC"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "HC",
+        "added": []
+      }
+    ]
+  },
+  "hc_single-3": {
+    "scenario": "hc_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "clinical-data-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "HC"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org3MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "HC",
+        "added": [
+          "Org3MSP"
+        ]
+      }
+    ]
+  },
+  "hc_single-4": {
+    "scenario": "hc_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "clinical-data-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "HC"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org3MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "HC",
+        "added": [
+          "Org3MSP"
+        ]
+      }
+    ]
+  },
+  "gov_single-2": {
+    "scenario": "gov_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "records-clerk-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "GOV"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "medium"
+      }
+    },
+    "authorized_recipients": [],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "GOV",
+        "added": []
+      }
+    ]
+  },
+  "gov_single-3": {
+    "scenario": "gov_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "records-clerk-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "GOV"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "medium"
+      }
+    },
+    "authorized_recipients": [],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "GOV",
+        "added": []
+      }
+    ]
+  },
+  "gov_single-4": {
+    "scenario": "gov_single",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "records-clerk-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "GOV"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "medium"
+      }
+    },
+    "authorized_recipients": [
+      "Org4MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "GOV",
+        "added": [
+          "Org4MSP"
+        ]
+      }
+    ]
+  },
+  "ci_critical-2": {
+    "scenario": "ci_critical",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "critical-infra-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "global",
+        "severity": "critical"
+      }
+    },
+    "authorized_recipients": [
+      "Org2MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      },
+      {
+        "rule": "severity_escalation",
+        "input": "critical",
+        "added": []
+      }
+    ]
+  },
+  "ci_critical-3": {
+    "scenario": "ci_critical",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "critical-infra-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "global",
+        "severity": "critical"
+      }
+    },
+    "authorized_recipients": [
+      "Org2MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      },
+      {
+        "rule": "severity_escalation",
+        "input": "critical",
+        "added": []
+      }
+    ]
+  },
+  "ci_critical-4": {
+    "scenario": "ci_critical",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "critical-infra-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "global",
+        "severity": "critical"
+      }
+    },
+    "authorized_recipients": [
+      "Org2MSP",
+      "Org4MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      },
+      {
+        "rule": "severity_escalation",
+        "input": "critical",
+        "added": [
+          "Org4MSP"
+        ]
+      }
+    ]
+  },
+  "gov_critical_dedup-2": {
+    "scenario": "gov_critical_dedup",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "natsec-coordination-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "GOV"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "global",
+        "severity": "critical"
+      }
+    },
+    "authorized_recipients": [],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "GOV",
+        "added": []
+      },
+      {
+        "rule": "severity_escalation",
+        "input": "critical",
+        "added": []
+      }
+    ]
+  },
+  "gov_critical_dedup-3": {
+    "scenario": "gov_critical_dedup",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "natsec-coordination-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "GOV"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "global",
+        "severity": "critical"
+      }
+    },
+    "authorized_recipients": [],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "GOV",
+        "added": []
+      },
+      {
+        "rule": "severity_escalation",
+        "input": "critical",
+        "added": []
+      }
+    ]
+  },
+  "gov_critical_dedup-4": {
+    "scenario": "gov_critical_dedup",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "natsec-coordination-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "GOV"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "global",
+        "severity": "critical"
+      }
+    },
+    "authorized_recipients": [
+      "Org4MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "GOV",
+        "added": [
+          "Org4MSP"
+        ]
+      },
+      {
+        "rule": "severity_escalation",
+        "input": "critical",
+        "added": []
+      }
+    ]
+  },
+  "hc_plus_explicit_fin_org-2": {
+    "scenario": "hc_plus_explicit_fin_org",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "health-billing-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "HC"
+        ],
+        "affected_jurisdictions": [
+          "Org1MSP"
+        ],
+        "distribution_scope": "multi_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org1MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "HC",
+        "added": []
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "Org1MSP",
+        "added": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "hc_plus_explicit_fin_org-3": {
+    "scenario": "hc_plus_explicit_fin_org",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "health-billing-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "HC"
+        ],
+        "affected_jurisdictions": [
+          "Org1MSP"
+        ],
+        "distribution_scope": "multi_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org1MSP",
+      "Org3MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "HC",
+        "added": [
+          "Org3MSP"
+        ]
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "Org1MSP",
+        "added": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "hc_plus_explicit_fin_org-4": {
+    "scenario": "hc_plus_explicit_fin_org",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "health-billing-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "HC"
+        ],
+        "affected_jurisdictions": [
+          "Org1MSP"
+        ],
+        "distribution_scope": "multi_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org1MSP",
+      "Org3MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "HC",
+        "added": [
+          "Org3MSP"
+        ]
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "Org1MSP",
+        "added": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "explicit_all_ci-2": {
+    "scenario": "explicit_all_ci",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "supply-chain-broker-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [
+          "ALL"
+        ],
+        "distribution_scope": "global",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org2MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "ALL",
+        "added": [
+          "Org1MSP"
+        ]
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "ALL",
+        "added": []
+      },
+      {
+        "rule": "reporter_exclusion",
+        "input": "Org1MSP",
+        "removed": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "explicit_all_ci-3": {
+    "scenario": "explicit_all_ci",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "supply-chain-broker-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [
+          "ALL"
+        ],
+        "distribution_scope": "global",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "ALL",
+        "added": [
+          "Org1MSP"
+        ]
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "ALL",
+        "added": []
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "ALL",
+        "added": [
+          "Org3MSP"
+        ]
+      },
+      {
+        "rule": "reporter_exclusion",
+        "input": "Org1MSP",
+        "removed": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "explicit_all_ci-4": {
+    "scenario": "explicit_all_ci",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "supply-chain-broker-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [
+          "ALL"
+        ],
+        "distribution_scope": "global",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "ALL",
+        "added": [
+          "Org1MSP"
+        ]
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "ALL",
+        "added": []
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "ALL",
+        "added": [
+          "Org3MSP"
+        ]
+      },
+      {
+        "rule": "explicit_jurisdiction",
+        "input": "ALL",
+        "added": [
+          "Org4MSP"
+        ]
+      },
+      {
+        "rule": "reporter_exclusion",
+        "input": "Org1MSP",
+        "removed": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "fin_reporter_self_empty-2": {
+    "scenario": "fin_reporter_self_empty",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "internal-fin-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "FIN"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "FIN",
+        "added": [
+          "Org1MSP"
+        ]
+      },
+      {
+        "rule": "reporter_exclusion",
+        "input": "Org1MSP",
+        "removed": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "fin_reporter_self_empty-3": {
+    "scenario": "fin_reporter_self_empty",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "internal-fin-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "FIN"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "FIN",
+        "added": [
+          "Org1MSP"
+        ]
+      },
+      {
+        "rule": "reporter_exclusion",
+        "input": "Org1MSP",
+        "removed": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "fin_reporter_self_empty-4": {
+    "scenario": "fin_reporter_self_empty",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "internal-fin-agent",
+      "reporter_org": "Org1MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "FIN"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "single_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "FIN",
+        "added": [
+          "Org1MSP"
+        ]
+      },
+      {
+        "rule": "reporter_exclusion",
+        "input": "Org1MSP",
+        "removed": [
+          "Org1MSP"
+        ]
+      }
+    ]
+  },
+  "ci_critical_reporter_ci-2": {
+    "scenario": "ci_critical_reporter_ci",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "ci-self-report-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "global",
+        "severity": "critical"
+      }
+    },
+    "authorized_recipients": [],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      },
+      {
+        "rule": "severity_escalation",
+        "input": "critical",
+        "added": []
+      },
+      {
+        "rule": "reporter_exclusion",
+        "input": "Org2MSP",
+        "removed": [
+          "Org2MSP"
+        ]
+      }
+    ]
+  },
+  "ci_critical_reporter_ci-3": {
+    "scenario": "ci_critical_reporter_ci",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "ci-self-report-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "global",
+        "severity": "critical"
+      }
+    },
+    "authorized_recipients": [],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      },
+      {
+        "rule": "severity_escalation",
+        "input": "critical",
+        "added": []
+      },
+      {
+        "rule": "reporter_exclusion",
+        "input": "Org2MSP",
+        "removed": [
+          "Org2MSP"
+        ]
+      }
+    ]
+  },
+  "ci_critical_reporter_ci-4": {
+    "scenario": "ci_critical_reporter_ci",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "ci-self-report-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "CI"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "global",
+        "severity": "critical"
+      }
+    },
+    "authorized_recipients": [
+      "Org4MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "CI",
+        "added": [
+          "Org2MSP"
+        ]
+      },
+      {
+        "rule": "severity_escalation",
+        "input": "critical",
+        "added": [
+          "Org4MSP"
+        ]
+      },
+      {
+        "rule": "reporter_exclusion",
+        "input": "Org2MSP",
+        "removed": [
+          "Org2MSP"
+        ]
+      }
+    ]
+  },
+  "multi_sector_fin_hc-2": {
+    "scenario": "multi_sector_fin_hc",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP"
+    ],
+    "report": {
+      "component_name": "cross-domain-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "FIN",
+          "HC"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "multi_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org1MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "FIN",
+        "added": [
+          "Org1MSP"
+        ]
+      },
+      {
+        "rule": "sector_mapping",
+        "input": "HC",
+        "added": []
+      }
+    ]
+  },
+  "multi_sector_fin_hc-3": {
+    "scenario": "multi_sector_fin_hc",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP"
+    ],
+    "report": {
+      "component_name": "cross-domain-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "FIN",
+          "HC"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "multi_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org1MSP",
+      "Org3MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "FIN",
+        "added": [
+          "Org1MSP"
+        ]
+      },
+      {
+        "rule": "sector_mapping",
+        "input": "HC",
+        "added": [
+          "Org3MSP"
+        ]
+      }
+    ]
+  },
+  "multi_sector_fin_hc-4": {
+    "scenario": "multi_sector_fin_hc",
+    "channel": [
+      "Org1MSP",
+      "Org2MSP",
+      "Org3MSP",
+      "Org4MSP"
+    ],
+    "report": {
+      "component_name": "cross-domain-agent",
+      "reporter_org": "Org2MSP",
+      "policy_metadata": {
+        "affected_sectors": [
+          "FIN",
+          "HC"
+        ],
+        "affected_jurisdictions": [],
+        "distribution_scope": "multi_jurisdiction",
+        "severity": "high"
+      }
+    },
+    "authorized_recipients": [
+      "Org1MSP",
+      "Org3MSP"
+    ],
+    "policy_trace": [
+      {
+        "rule": "sector_mapping",
+        "input": "FIN",
+        "added": [
+          "Org1MSP"
+        ]
+      },
+      {
+        "rule": "sector_mapping",
+        "input": "HC",
+        "added": [
+          "Org3MSP"
+        ]
+      }
+    ]
+  }
+}

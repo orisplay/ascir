@@ -1,0 +1,86 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23007568'/%3E%3Cpath d='M20 6L34 20 20 34 6 20Z' fill='white'/%3E%3C/svg%3E"><title>ASCIR · Investigation workbench</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f6f8;font:15px/1.5 system-ui;color:#123148}header{background:#102f46;color:white;padding:13px 3vw}header div,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}strong{font-size:19px;margin-right:auto}a,header span{color:#88e6d5}button,select{background:white;color:#123148;border:1px solid #cad9de;border-radius:9px;font:inherit;padding:8px 13px;cursor:pointer}button:hover,button.active{background:#007568;color:white}nav{padding:9px 3vw;gap:6px;background:white}iframe{border:0;width:100%;height:calc(100dvh - 128px);min-height:490px;display:block} [hidden]{display:none!important}main{max-width:1060px;margin:auto;padding:24px}article{padding:20px;background:white;border-radius:16px;margin:14px 0;overflow-wrap:anywhere}small{color:#00685e;font-weight:bold;letter-spacing:1px}h1{font-size:clamp(25px,4vw,38px);margin:5px 0}h2{margin:4px 0}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:10px;border-bottom:1px solid #dce7eb}code{overflow-wrap:anywhere}#feed{max-height:32vh;overflow:auto}select{max-width:100%}
+dialog{margin:0 0 0 auto;width:min(430px,94vw);max-width:100vw;height:100dvh;max-height:100dvh;border:0;color:#123148;padding:20px}dialog::backdrop{background:#102f4655}#feed{max-height:none;overflow-wrap:anywhere}#feed div{padding:12px 0;border-bottom:1px solid #dde5eb}#dismiss{float:right}#tip{display:flex;align-items:center;gap:12px;padding:9px 3vw;background:#dcf5ef}#instruction{flex:1}#tip button{padding:5px 10px}#cards,#steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:10px}#cards button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding:17px;line-height:1.4}#cards button:hover small{color:white}#cards h2{font-size:19px;margin:10px 0}main{max-width:1190px}.intro{padding:clamp(20px,4vw,48px);margin-bottom:18px;border-radius:22px;background:radial-gradient(circle at 94% 40%,#146967,#102f46 54%);color:white}.intro small{color:#93eadb}.intro h1{font-size:clamp(30px,4vw,50px);line-height:1.1;letter-spacing:-.035em;margin:18px 0}.intro p{max-width:620px;font-size:18px}.intro .active{background:#81e3cc;color:#102f46;font-weight:bold}article a{color:#006957}article{overflow:auto}#steps button{border-top:5px solid #a2b6be}#steps .active{border-color:#59d1bc}#steps .past{background:#cef3eb;color:#123148;border-color:teal}iframe{height:calc(100dvh - 185px)}@media(max-width:680px){#tip{flex-wrap:wrap;font-size:14px}#instruction{flex-basis:100%;order:3}nav{flex-wrap:nowrap;overflow:auto}header div{gap:6px}header strong{width:100%}button{padding:7px;font-size:14px}main{padding:13px}#cards{grid-template-columns:1fr}td,th{padding:6px}}
+</style>
+<header><div><strong>◇ ASCIR　 /　 Investigation workbench</strong><span id=edition>Public demo · no live writes</span><a href="https://github.com/orisplay/ascir" target=_blank rel=noopener>GitHub ↗</a><button id=citeBtn>Cite ASCIR</button><button id=show>Session · 0</button><button id=download>Export JSON ↓</button></div></header><dialog id=citeBox aria-labelledby=citeTitle><form method=dialog style="float:right"><button>Close ×</button></form><h2 id=citeTitle>Cite ASCIR</h2><small>Software citation · 2026</small><p>Aigbogun, O. O. (2026). ASCIR: Agentic Supply-Chain Incident Routing [Computer software]. GitHub. https://github.com/orisplay/ascir</p><p>For reproducibility, include the release tag or commit you used.</p><h3>BibTeX</h3><pre style="white-space:pre-wrap;overflow-wrap:anywhere">@misc{aigbogun2026ascir,
+  author = {Aigbogun, Osayomore O.},
+  title = {{ASCIR}: Agentic Supply-Chain Incident Routing},
+  year = {2026},
+  howpublished = {GitHub},
+  note = {Computer software},
+  url = {https://github.com/orisplay/ascir}
+}</pre><button id=bibSave>Download .bib</button> <a style="color:#00685e" href="https://github.com/orisplay/ascir/blob/main/CITATION.cff">CITATION.cff</a></dialog><dialog id=drawer aria-label="Session history"><button id=dismiss>Close ×</button><h2>Session history</h2><p>Newest first. Session history clears when you reload.</p><div id=feed></div></dialog>
+<nav id=tabs></nav><aside id=tip hidden><small id=position></small><span id=instruction></span><button id=advance></button><button aria-label="Hide hint" onclick="tip.hidden=true">×</button></aside><div id=panels></div>
+<script src="data.js"></script><script>
+const log=[],views=[],links=[]
+function note(action,data={}){log.push({utc:new Date().toISOString(),action,data});show.textContent='Session · '+log.length;let el=document.createElement('div');el.style.width='100%';el.textContent=new Date().toLocaleTimeString()+' · '+action;feed.prepend(el)}
+document.getElementById('citeBtn').onclick=()=>document.getElementById('citeBox').showModal()
+document.getElementById('bibSave').onclick=()=>{
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([document.querySelector('#citeBox pre').textContent],{type:'text/plain'}))
+ a.download='ASCIR.bib'
+ a.click()
+ setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+}
+show.onclick=()=>drawer.showModal();dismiss.onclick=()=>drawer.close()
+download.onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({version:'3.2',scope:'Browser exercise and archived selections. No live requests to Fabric.',log},null,2)],{type:'application/json'}));a.download='ASCIR-session-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+function add(name,url,html){
+let b=document.createElement('button'),p=document.createElement(url?'iframe':'main');p.hidden=true;b.textContent=name;tabs.append(b);panels.append(p);views.push(p);links.push(b)
+if(url)p.title=name;else p.innerHTML=html
+b.onclick=()=>{b.scrollIntoView({block:'nearest',inline:'nearest'});views.forEach(v=>v.hidden=v!==p);links.forEach(l=>l.classList.toggle('active',l===b));if(url&&!p.hasAttribute('src'))p.src=url;note(name);window.scrollTo(0,0)}
+}
+add('Routing','routing.html')
+add('Registry',null,'<small>ARCHIVED · FOUR GATEWAYS</small><h1>What changes with one character?</h1><p>Only the lookup identifier changed. Unknown means the registry could not classify it.</p><button onclick="registry(0)">Original lookup</button> <button onclick="registry(1)">Changed lookup</button><article id=reg></article>')
+function registry(i){let r=evidence.registry[i];reg.innerHTML='<code>'+r.hash.slice(0,-1)+'<mark>'+r.hash.slice(-1)+'</mark></code><table><tr><th>Identity<th>Status<th>Active<th>Time (ms)</tr>'+r.rows.map(x=>'<tr><td>'+x.org+'<td>'+x.status+'<td>'+x.active+'<td>'+x.ms+'</tr>').join('')+'</table>';note('Registry replay · '+r.mode,r)}
+add('Transactions',null,'<small>ARCHIVED · ISOLATED LAB</small><h1>From registration to routing</h1><p>Step through three committed writes. The routing decision identifies a recipient. Notification delivery was outside this test.</p><div id=steps></div><article id=tx></article>')
+function step(i){Array.from(steps.children).forEach((b,j)=>b.className=j<i?"past":j===i?"active":"");let r=evidence.tx[i];tx.innerHTML='<small>BLOCK '+r.block+' / '+r.valid_peers+' OF 4 VALID</small><h2>'+r.action+'</h2><p>'+['Revision 1 registered as known good.','Revision 2 reported as compromised. Revision 1 remains known good.','Selected recipient · '+evidence.to.join(', ')][i]+'</p><p>Invoke wait · '+r.invoke_wait_ms+' ms</p>Transaction ID<br><code>'+r.tx_id+'</code>';note('Lab replay · '+r.action,r)}
+evidence.tx.forEach((r,i)=>{let b=document.createElement('button');b.textContent='Block '+r.block+' · '+['Register','Report','Route'][i];b.onclick=()=>step(i);steps.append(b)})
+add('Observers',null,'<small>ARCHIVED · 88 OBSERVATIONS</small><h1>Who could read the report?</h1><p>All 88 channel records were visible and all digests matched. Private reads produced 52 matches and 36 denials.</p><label>Block <select id=pick></select></label><article id=obs></article><button id=follow>Explore this denial →</button>')
+for(let n=778;n<=788;n++)pick.add(new Option(n+' · '+evidence.audit.find(x=>x.block==n).collection,n))
+pick.value='787'
+function audit(){let rows=evidence.audit.filter(x=>x.block==pick.value);obs.innerHTML='<h2>'+rows[0].scenario.replaceAll('_',' ')+'</h2><table><tr><th>Org<th>Admin<th>User1</tr>'+[1,2,3,4].map(i=>'<tr><td>Org'+i+['Admin','User1'].map(u=>{let x=rows.find(x=>x.org=='Org'+i+'MSP'&&x.identity==u);return '<td style="color:'+(x.read=='match'?'teal':'#993e22')+'">'+x.read.replace('_',' ') }).join('')+'</tr>').join('')+'</table>';let denied=rows.filter(x=>x.read=='read_denied');follow.hidden=!denied.length;if(denied.length){let org=denied.at(-1).org[3];follow.textContent='Explore Org'+org+' denial →';follow.onclick=()=>{let f=views[4];let go=()=>f.contentWindow.preset(+pick.value,+org);if(f.contentWindow?.preset)go();else f.addEventListener('load',go,{once:true});links[4].click()}}note('Observer replay · '+pick.value,rows)}
+pick.onchange=audit
+add('Disclosure','disclosure.html')
+for(let [i,fn] of [[1,()=>registry(0)],[2,()=>step(0)],[3,audit]])links[i].addEventListener('click',fn,{once:true})
+window.onmessage=e=>{if(e.origin===location.origin&&[views[0],views[4]].some(v=>v.contentWindow===e.source)&&e.data?.ascir)note(e.data.ascir,e.data.result)}
+
+const hints=[
+'Load a peer outage. Retry unchanged, then restore service and retry. Watch the pending recipient.',
+'Select Changed lookup. Compare the four gateways with the original lookup.',
+'Select each block to trace the registration, compromise report and routing decision.',
+'Choose block 787. Compare Org3 with Org2, then explore the Org3 denial.',
+'Change Denial only to Known audience map. Then try a false identification.'
+]
+function guideStep(i){
+ instruction.textContent=hints[i];position.textContent='STEP '+(i+1)+' OF 5'
+ advance.textContent=i===4?'Finish tour':'Next →'
+ advance.onclick=()=>links[i===4?5:i+1].click()
+ tip.hidden=false
+}
+add('Overview',null,`<section class="intro"><small>AGENTIC SUPPLY-CHAIN INCIDENT ROUTING</small>
+<h1>Who receives the alert?<br>What can others still see?</h1>
+<p>Follow a synthetic incident through a peer outage. Then inspect archived Fabric records to see what an excluded organization can infer.</p>
+<button class=active id="tourStart">Start guided investigation →</button> <button id="inspect787">Inspect block 787</button>
+</section>
+<div id=cards></div>
+<article><b>How to read the evidence</b><p>The simulation and archived experiments use separate examples. The transaction replay covers three writes in an isolated lab. The observer audit covers 11 cases, four organizations and two identities. A routing decision alone cannot establish delivery.</p>
+<a href="api/index.json" target="_blank" rel="noopener">Browse the reference API ↗</a> · <button id=dataset>Download replay data ↓</button></article>`)
+tabs.prepend(links[5])
+document.getElementById('tourStart').onclick=()=>links[0].click()
+document.getElementById('inspect787').onclick=()=>{
+ const changed=pick.value!=='787'
+ pick.value='787'
+ links[3].click()
+ if(changed)audit()
+}
+const cardsList=['Interrupt a peer and test recovery','Compare two manifest lookups','Trace three committed writes','Compare 88 access checks','Test a misleading identification']
+cardsList.forEach((text,i)=>{
+ let b=document.createElement('button');b.innerHTML='<small>0'+(i+1)+' / '+['SIMULATE','REPLAY','REPLAY','REPLAY','ANALYZE'][i]+'</small><h2>'+links[i].textContent+'</h2>'+text
+ b.onclick=()=>links[i].click();cards.append(b)
+ links[i].addEventListener('click',()=>guideStep(i))
+})
+links[5].addEventListener('click',()=>tip.hidden=true)
+dataset.onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(evidence,null,2)],{type:'application/json'}));a.download='ASCIR-replay.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+links[5].click()
+</script></html>

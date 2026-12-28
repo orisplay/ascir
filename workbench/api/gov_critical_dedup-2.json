@@ -1,0 +1,32 @@
+{
+  "scenario": "gov_critical_dedup",
+  "channel": [
+    "Org1MSP",
+    "Org2MSP"
+  ],
+  "report": {
+    "component_name": "natsec-coordination-agent",
+    "reporter_org": "Org1MSP",
+    "policy_metadata": {
+      "affected_sectors": [
+        "GOV"
+      ],
+      "affected_jurisdictions": [],
+      "distribution_scope": "global",
+      "severity": "critical"
+    }
+  },
+  "authorized_recipients": [],
+  "policy_trace": [
+    {
+      "rule": "sector_mapping",
+      "input": "GOV",
+      "added": []
+    },
+    {
+      "rule": "severity_escalation",
+      "input": "critical",
+      "added": []
+    }
+  ]
+}

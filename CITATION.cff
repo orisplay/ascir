@@ -9,3 +9,8 @@ authors:
 repository-code: "https://github.com/orisplay/ascir"
 url: "https://orisplay.github.io/ascir/"
 license: MIT
+version: "1.0.0"
+abstract: >-
+  ASCIR supports artifact-level detection and jurisdiction-aware incident routing
+  using Hyperledger Fabric. The included browser workbench combines synthetic
+  routing simulations with archived registry, transaction and observer results.

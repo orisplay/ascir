@@ -62,7 +62,20 @@ documentation are released under CC-BY-4.0.
 
 ## Citation
 
-A `CITATION.cff` file will be added at first public release.
+Aigbogun, O. O. (2026). ASCIR: Agentic Supply-Chain Incident Routing [Computer software]. GitHub. https://github.com/orisplay/ascir
+
+For reproducibility, include the release tag or commit you used. [Citation metadata](CITATION.cff)
+
+```bibtex
+@misc{aigbogun2026ascir,
+  author = {Aigbogun, Osayomore O.},
+  title = {{ASCIR}: Agentic Supply-Chain Incident Routing},
+  year = {2026},
+  howpublished = {GitHub},
+  note = {Computer software},
+  url = {https://github.com/orisplay/ascir}
+}
+```
 
 ## Contact
 

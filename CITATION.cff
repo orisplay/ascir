@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use ASCIR, please cite the software and identify the release or commit you used."
+type: software
+title: "ASCIR: Agentic Supply-Chain Incident Routing"
+authors:
+  - family-names: Aigbogun
+    given-names: Osayomore O.
+    orcid: "https://orcid.org/0009-0003-0571-8038"
+repository-code: "https://github.com/orisplay/ascir"
+url: "https://orisplay.github.io/ascir/"
+license: MIT
